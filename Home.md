@@ -17,8 +17,6 @@ x: 表示 **程式尚未準備**
 |[GoogLeNet](https://github.com/jacky10001/tf2-mycnn/blob/main/mycnn/googlenet.py#L71-L132)|CatsVsDogs|SGD|Cross-Entropy|94.31%|
 |[ResNet50](https://github.com/jacky10001/tf2-mycnn/blob/main/mycnn/resnet.py#L102-L159)|CatsVsDogs|Adam|Cross-Entropy|94.02%|
 
-> 目前結果都是從頭訓練神經網路，所以訓練的超參數都還沒調整，  
-> 現階段是用 MNIST、貓狗這兩個資料集驗證程式是否可以正常運作。
 ### 分割 (Segmentation)
 
 |架構名稱|資料|效能(準確度)|
